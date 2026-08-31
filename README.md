@@ -12,3 +12,35 @@ We propose the Fire Spectral-Index Gating Network (FireSIG-Net), which processes
 FireSIG-Net achieved a scene-averaged mean intersection over union (mIoU) of 0.929, outperforming both generic segmentation models and wildfire-specific models and improving mIoU by 0.028 over the best-performing prior model while attaining high precision and recall simultaneously.
 Ablation experiments showed that the multi-scale fusion and the spectral index gate act complementarily.
 The labeling procedure relies solely on satellite data and official burned-area statistics and can be extended to other regions with similar wildfire environments, and embedding the physically established spectral response of burning into the architecture offers a practical solution under limited regional data.
+
+
+## System Requirements
+All experiments were conducted under the following hardware and software configuration:
+
+### Hardware Environment
+* Workstation: 
+* CPU: 
+* Memory:
+* GPU: 
+* Storage: 
+* Operating System:
+### Software Environment
+* Python: 
+* PyTorch:
+* TensorFlow: 
+* scikit-learn:
+
+## 1. Preparation
+Coming soon
+
+## 2. Dataset
+Coming soon
+
+## 3. Training
+Coming soon
+
+## 4. Evaluation
+Coming soon
+
+## 5. Citation
+Coming soon
